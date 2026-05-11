@@ -1,1 +1,2 @@
-# Netflix---Data-Exploration-and-Visualisation
+# Netflix - Data-Exploration and Visualisation
+•	Project Description: - Conducted data analysis using Python libraries in Jupyter Notebook to explore insightful information on 8807 shows. The solution uncovered patterns regarding genre, top directors, and the best week and month to release a show or movie. This significantly provided actionable recommendations to help Netflix decide which type of shows/movies to produce and how to grow the business
